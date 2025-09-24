@@ -1,0 +1,2 @@
+# tomGPT
+Tiny GPT model
